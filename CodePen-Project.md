@@ -104,7 +104,7 @@ Initially, you can use placeholder images to get the project going. All you need
 
 ### Cloudinary
 
-[Image optimisation](https://cloudinary.com/documentation/image_optimization) is a very important part of front-end web development. One reason CodePen doesn't allow images/videos is that hosting them can take a lot of space and they don't want to be a content delivery network (CDN service).
+[Image optimisation](https://cloudinary.com/documentation/image_optimization) is a very important part of front-end web development. One reason CodePen doesn't allow images/videos is that hosting them can take a lot of space.
 
 There are free image/video hosting services called **content delivery networks** (CDN for short) available though. One I use is [Cloudinary](https://cloudinary.com/). You can create an account and download all your images/videos to their server. Then you can link the images form there to your CodePen project.
 
