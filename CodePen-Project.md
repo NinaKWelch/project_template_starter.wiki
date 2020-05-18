@@ -32,11 +32,19 @@ Your project should look something like this:
 
 Once the project has been created each member of the team can fork it for themselves.
 
-1. Project manager sends everyone a link to the project via email or Slack
+For project manager:
 
-2. Each member signs in to their CodePen profile
+1. Open **Settings** (top right)
 
-3. Once signed in, go to the project page
+2. Give the project a _title_ and short _description_
+
+3. Send everyone a link to the project via email or Slack
+
+For team members:
+
+1. Signs in to your CodePen profile
+
+3. Go to the project page
 
 4. Select **Fork** at the bottom right corner of the project page
 
@@ -44,4 +52,14 @@ Once the project has been created each member of the team can fork it for themse
 
 This copies all the project files to your own account
 
+
+## Developing a project
+
+Now that your basic project is set up and everyone has a copy of it, each of you can start working on it independently.
+
+Any changes team members make to the project will not create any changes in the original project. Only the project manage will have control over what goes in.
+
+At this point, you can decide who will work on which part of the project and communicate with the project manager, when the code is ready to be included in the original project file.
+
+The project manager can then go over the code and copy it to the original project folder.
 
