@@ -110,7 +110,7 @@ There are free image/video hosting services called **content delivery networks**
 
 1. Create an account at https://cloudinary.com
 
-2. Watch the [Dashboard intro](https://res.cloudinary.com/orlyborly/video/upload/Training/UI_Final-2.mp4) video
+2. Watch the [Dashboard Intro](https://res.cloudinary.com/orlyborly/video/upload/Training/UI_Final-2.mp4) video
 
 3. Watch the [Media Library Intro](https://res.cloudinary.com/orlyborly/video/upload/Training/Media_Library_Final.mp4) video
 
@@ -118,6 +118,6 @@ There are free image/video hosting services called **content delivery networks**
 
 5. Watch the [Media Library Upload](https://res.cloudinary.com/orlyborly/video/upload/Training/Upload_ML_Final.mp4) video
 
-6. Watch the [Optimization Tips](https://res.cloudinary.com/orlyborly/video/upload/Training/Upload_ML_Final.mp4) video
+6. Watch the [Optimization Tips](https://res.cloudinary.com/orlyborly/video/upload/Training/optimizations3.mp4) video
 
 
