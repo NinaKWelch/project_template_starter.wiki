@@ -70,9 +70,9 @@ To access the project you copied (or created if you are the project manager), cl
 
 ## Linking the project
 
-Now that everyone in the team has forked the project, the **project manager** can see each forked project by opening their CodePen profile (click on the profile pic at the top right and choose **Profile**) and selecting **followers**. Other option is to use the links team members have sent.
+Now that everyone in the team has forked the project, the **project manager** can see each forked project by opening her CodePen profile (click on the profile pic at the top right and choose **Profile**) and selecting **followers**. Other option is to use the links team members have sent.
 
-The team members can see changes in the original project either by using the link to the project or by going to their CodePen profile and selecting **Following**. This will bring up the project managers CodePen profile where the original project can be found.
+A team member can see changes in the original project either by using the link to the project or by going to her CodePen profile and selecting **Following**. This will bring up the project managers CodePen profile where the original project can be found.
 
 ## Collaborating on a project
 
