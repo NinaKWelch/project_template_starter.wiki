@@ -26,11 +26,13 @@ You can use my [Example Project](https://codepen.io/NinaW/project/editor/ZBkJzB)
 
 3. Open you _index.html_ file 
 
-4. Drag down the _PREVIEW_ tab to see the code underneath
+4. Drag down the _Preview_ panel to see the code underneath
 
 Your project should look something like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1589811979/codepen_1_l7tyc1.png)
+
+Check [Project Editor](https://blog.codepen.io/documentation/project-editor/) and [Directories and Files](https://blog.codepen.io/documentation/directories-and-files/) for more information.
 
 ## Sharing a project
 
@@ -76,7 +78,9 @@ A team member can see changes in the original project either by using the link t
 
 ## Collaborating on a project
 
-After these steps everyone has a copy of the project and each one of you can start working on it independently. Always remember to save any changes you have made by clicking on the **Save** button on top. 
+After these steps everyone has a copy of the project and each one of you can start working on it independently. Always remember to save any changes you have made by clicking on the **Save** button on top.
+
+Check [Saving and Running a Project](https://blog.codepen.io/documentation/saving-running-project/) for more information.
 
 Any changes team members make to their forked projects will not create any changes in the original project. Only the project manager will have control over what goes in.
 
