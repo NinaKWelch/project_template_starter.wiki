@@ -58,11 +58,11 @@ Once the project has been created each member of the team can fork it for themse
 
 5. Confirm by selecting **Fork Project**
 
+This copies all the project files to your own account as if it was your own project.
+
 6. Send your project manager a link to the forked project via email or Slack
 
 7. Click on the **Pin** icon to add the project to your Dashboard
-
-This copies all the project files to your own account as if it was your own project.
 
 ## Accessing the project 
 
