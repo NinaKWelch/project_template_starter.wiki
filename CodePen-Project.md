@@ -94,6 +94,8 @@ When you want to see how the project looks like in the browser or when you want 
 
 This will show you a 'live' version of the project in another browser tab and you can open Dev Tools form there.
 
+Check [Debug View](https://blog.codepen.io/documentation/debug-view/) for more information.
+
 ## Images
 
 Unfortunately CodePen doesn't allow you to add images to your project folders unless you are a pro member. However, you can add links to images that are hosted externally.
