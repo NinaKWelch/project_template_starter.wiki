@@ -22,7 +22,7 @@ You can use my [Example Project](https://codepen.io/NinaW/project/editor/ZBkJzB)
 
 3. Open you _index.html_ file 
 
-4. Drag down the PREVIEW section to see the code underneath.
+4. Drag down the _PREVIEW_ section to see the code underneath
 
 Your project should look something like this:
 
@@ -32,34 +32,63 @@ Your project should look something like this:
 
 Once the project has been created each member of the team can fork it for themselves.
 
-For project manager:
+### For project manager:
 
 1. Open **Settings** (top right)
 
-2. Give the project a _title_ and short _description_
+2. Give the project a _title_ and short _description
 
 3. Send everyone a link to the project via email or Slack
 
-For team members:
+4. Click on the **Pin** icon to pin the project to your Dashboard
+
+To access your project in the future, click on your profile pic at the top right corner, select **Dashboard** and then **Projects**.
+
+### For team members:
 
 1. Signs in to your CodePen profile
 
-3. Go to the project page
+2. Go to the project page
+
+3. Click on the **+ Follow** link on top left (next to the project name)
 
 4. Select **Fork** at the bottom right corner of the project page
 
 5. Confirm by selecting **Fork Project**
 
-This copies all the project files to your own account
+6. Send your project manager a link to the forked project via email or Slack
 
+7. Click on the **Pin** icon to pin the project to your Dashboard
 
-## Developing a project
+This copies all the project files to your own account. To access your project in the future, click on your profile pic at the top right corner, select **Dashboard** and then **Projects**.
+
+## Linking the project
+
+Once everyone in the team has forked the project, the **project manager** can see each forked project by opening their CodePen profile (click on the profile pic at the top right and choose** Profile**) and selecting **followers**. Other option is to use the links them members have sent.
+
+The team members can see changes in the original project either by using the link to the project or by going to their CodePen profile and  selecting **Following**. This will bring up the project managers CodePen profile where the original project can be found.
+
+## Collaborating on a project
 
 Now that your basic project is set up and everyone has a copy of it, each of you can start working on it independently.
 
-Any changes team members make to the project will not create any changes in the original project. Only the project manage will have control over what goes in.
+Any changes team members make to their forked projects will not create any changes in the original project. Only the project manager will have control over what goes in.
 
-At this point, you can decide who will work on which part of the project and communicate with the project manager, when the code is ready to be included in the original project file.
+At this point, you can decide who will work on which part of the project and communicate with each other via Slack. Once a team member thinks her work is done, she can let the project manager know. 
 
 The project manager can then go over the code and copy it to the original project folder.
+
+Once changes are made to the original project, team members can copy them to their own forked projects.
+
+## Images
+
+Unfortunately CodePen doesn't allow you to add images to your project folders. However, you can add links to images that are hosted externally.
+
+Initially, you can use placeholder images to get the project going. All you need to do is add a `src` attribute to your `img` element with a link to placehold.it. You can define the size of the image by adding some numbers representing pixel width and pixel height to the link:
+
+```
+<img src="https://placehold.it/400x400" alt="Placeholder Image">
+```
+
+### Cloudinary
 
