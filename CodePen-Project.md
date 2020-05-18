@@ -48,7 +48,7 @@ Once the project has been created each member of the team can fork it for themse
 
 ### For team members:
 
-1. Signs in to CodePen 
+1. Sign in to CodePen 
 
 2. Go to the project page via the link you have been sent
 
