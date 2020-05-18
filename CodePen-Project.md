@@ -1,8 +1,12 @@
-You can work collaboratively by creating a project on CodePen. All the collaborators need a CodePen profile. Creating a profile is easy. Just go to https://codepen.io/ and follow the instructions.
+You can work on a project collaboratively by creating a CodePen Project. All the collaborators need their own CodePen profiles for this to work.
+
+## Creating a profile
+
+Creating a CodePen profile is easy. Just go to https://codepen.io/ and follow the instructions.
 
 ## Creating a project
 
-You only need to create one project for the whole team. This original project will be the place where all the code will be assembled, so who ever creates the project has to manage it. 
+You only need to create **one project** for the whole team. This original project is where all the code will be assembled, so who ever creates the project has to manage it. 
 
 You can either create all the project folders and files inside CodePen or import folders and files form your computer.
 
@@ -22,7 +26,7 @@ You can use my [Example Project](https://codepen.io/NinaW/project/editor/ZBkJzB)
 
 3. Open you _index.html_ file 
 
-4. Drag down the _PREVIEW_ section to see the code underneath
+4. Drag down the _PREVIEW_ tab to see the code underneath
 
 Your project should look something like this:
 
@@ -36,19 +40,17 @@ Once the project has been created each member of the team can fork it for themse
 
 1. Open **Settings** (top right)
 
-2. Give the project a _title_ and short _description
+2. Give the project a _title_ and short _description_
 
 3. Send everyone a link to the project via email or Slack
 
-4. Click on the **Pin** icon to pin the project to your Dashboard
-
-To access your project in the future, click on your profile pic at the top right corner, select **Dashboard** and then **Projects**.
+4. Click on the **Pin** icon to add the project to your Dashboard
 
 ### For team members:
 
-1. Signs in to your CodePen profile
+1. Signs in to CodePen 
 
-2. Go to the project page
+2. Go to the project page via the link you have been sent
 
 3. Click on the **+ Follow** link on top left (next to the project name)
 
@@ -58,27 +60,37 @@ To access your project in the future, click on your profile pic at the top right
 
 6. Send your project manager a link to the forked project via email or Slack
 
-7. Click on the **Pin** icon to pin the project to your Dashboard
+7. Click on the **Pin** icon to add the project to your Dashboard
 
-This copies all the project files to your own account. To access your project in the future, click on your profile pic at the top right corner, select **Dashboard** and then **Projects**.
+This copies all the project files to your own account as if it was your own project.
+
+## Accessing the project 
+
+To access the project you copied (or created if you are the project manager), click on your profile pic at the top right corner, select **Dashboard** and then **Projects**.
 
 ## Linking the project
 
-Once everyone in the team has forked the project, the **project manager** can see each forked project by opening their CodePen profile (click on the profile pic at the top right and choose** Profile**) and selecting **followers**. Other option is to use the links them members have sent.
+Now that everyone in the team has forked the project, the **project manager** can see each forked project by opening their CodePen profile (click on the profile pic at the top right and choose **Profile**) and selecting **followers**. Other option is to use the links team members have sent.
 
-The team members can see changes in the original project either by using the link to the project or by going to their CodePen profile and  selecting **Following**. This will bring up the project managers CodePen profile where the original project can be found.
+The team members can see changes in the original project either by using the link to the project or by going to their CodePen profile and selecting **Following**. This will bring up the project managers CodePen profile where the original project can be found.
 
 ## Collaborating on a project
 
-Now that your basic project is set up and everyone has a copy of it, each of you can start working on it independently.
+After these steps everyone has a copy of the project and each one of you can start working on it independently.
 
 Any changes team members make to their forked projects will not create any changes in the original project. Only the project manager will have control over what goes in.
 
-At this point, you can decide who will work on which part of the project and communicate with each other via Slack. Once a team member thinks her work is done, she can let the project manager know. 
+At this point, you can decide who will work on which part of the project and communicate with each other via Slack.
 
-The project manager can then go over the code and copy it to the original project folder.
+When a team member is ready to submit her work, she can let the project manager know. The project manager can then go over the code and copy it to the original project.
 
 Once changes are made to the original project, team members can copy them to their own forked projects.
+
+## CodePen Views
+
+When you want to see how the project looks like in the browser or when you want to use Chrome Dev Tools to view it on different screens, click on **Change View** button on top and select **Debug Mode**. 
+
+This will show you a 'live' version of the project in another browser tab and you can open Dev Tools form there.
 
 ## Images
 
@@ -91,4 +103,21 @@ Initially, you can use placeholder images to get the project going. All you need
 ```
 
 ### Cloudinary
+
+[Image optimisation](https://cloudinary.com/documentation/image_optimization) is a very important part of front-end web development. One reason CodePen doesn't host images is that they can take a lot of space and they don't want to be a content delivery network (CDN service).
+
+There are free CDN services available though. One I use is [Cloudinary](https://cloudinary.com/). You can create an account and download all your images/videos to their server. Then you can link the images form there to your CodePen project.
+
+1. Create an account at https://cloudinary.com
+
+2. Watch the [Dashboard intro](https://res.cloudinary.com/orlyborly/video/upload/Training/UI_Final-2.mp4) video
+
+3. Watch the [Media Library Intro](https://res.cloudinary.com/orlyborly/video/upload/Training/Media_Library_Final.mp4) video
+
+4. Watch the [Transformation Basic](https://res.cloudinary.com/orlyborly/video/upload/Training/transformations_UI_final.mp4) video
+
+5. Watch the [Media Library Upload](https://res.cloudinary.com/orlyborly/video/upload/Training/Upload_ML_Final.mp4) video
+
+6. Watch the [Optimization Tips](https://res.cloudinary.com/orlyborly/video/upload/Training/Upload_ML_Final.mp4) video
+
 
