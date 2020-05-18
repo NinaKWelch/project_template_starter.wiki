@@ -94,7 +94,7 @@ This will show you a 'live' version of the project in another browser tab and yo
 
 ## Images
 
-Unfortunately CodePen doesn't allow you to add images to your project folders. However, you can add links to images that are hosted externally.
+Unfortunately CodePen doesn't allow you to add images to your project folders unless you are a pro member. However, you can add links to images that are hosted externally.
 
 Initially, you can use placeholder images to get the project going. All you need to do is add a `src` attribute to your `img` element with a link to [placeholder.com](https://placeholder.com). You can define the size of the image by adding some numbers representing pixel width and pixel height to the link:
 
