@@ -8,6 +8,26 @@ You only need to create one project for the whole team. This original project wi
 
 You can either create all the project folders and files inside CodePen or import folders and files form your computer.
 
+If you want to import files form your computer, start by creating a project in **VSCode**. You can just do a very basic starter template with all the required files and folders. Note that you can't add images to CodePen, so image folder is not needed (more about this later).
+
 1. Sign in to CodePen
 
-2. 
+2. Select **Project** form the side menu on the left
+
+Option 1 - Drag and drop you files from the computer
+
+If you use this option, **do not** drag and drop (or upload) the project root folder into CodePen. Instead, drag and drop (or upload) all the folders and files inside the root folder only. This is because CodePen creates the root folder for you.
+
+Option 2 - Create the project folders (directories) and files inside the CodePen Project by selecting **New File** or **New Directory**.
+
+You can use my [Example Project ](https://codepen.io/NinaW/project/editor/ZBkJzB) as a guide for a structure for your project.
+
+3. Open you index.html file 
+
+4. Drag down the preview section to see the code underneath.
+
+Your project should look something like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1589811979/codepen_1_l7tyc1.png)
+
+
