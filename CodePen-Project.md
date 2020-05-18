@@ -78,9 +78,7 @@ A team member can see changes in the original project either by using the link t
 
 ## Collaborating on a project
 
-After these steps everyone has a copy of the project and each one of you can start working on it independently. Always remember to save any changes you have made by clicking on the **Save** button on top.
-
-Check [Saving and Running a Project](https://blog.codepen.io/documentation/saving-running-project/) for more information.
+After these steps everyone has a copy of the project and each one of you can start working on it independently. Always [remember to save]https://blog.codepen.io/documentation/saving-running-project/ any changes you have made by clicking on the **Save** button on top.
 
 Any changes team members make to their forked projects will not create any changes in the original project. Only the project manager will have control over what goes in.
 
