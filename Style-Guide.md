@@ -80,6 +80,49 @@ Once you have decided what your chosen colors are, you can add classes for them.
 .btn-primary:active { background-color: #a00037; }
 ```
 
+## Typography
 
 
+A good rule of thumb is to choose one font style for the text and another one for headers, but this is up to you. However, you should select a distinct font for your brand.
+
+Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point and then add imported fonts to them, if you so choose. [Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online.
+
+[Google fonts](https://fonts.google.com/) is a good place to start looking for a suitable font for your brand.
+
+You will have to **import** Google fonts to your project in order to use them. When importing Google fonts, you can choose to import all styles for the specific font or only the ones you need. The less you import, the faster your page will load.
+
+
+Once you have decided what fonts to use, add them to your style guide. 
+
+1. Link the imported styles to the head element
+
+```
+<head>
+  //...
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+</head>
+
+```
+
+2. Create the styles: 
+
+```
+body {
+  font: 16px 'Open Sans', Arial, Helvetica, sans-serif;
+}
+
+.brand-name {
+  font-family: 'Lobster', cursive;
+  font-size: 1.2em;
+  color: #d81b60;
+}
+
+.text-bold {
+   font-weight: 700;
+}
+
+.text-italic {
+   font-style: italic;
+}
+```
 
