@@ -82,7 +82,6 @@ Once you have decided what your chosen colors are, you can add classes for them.
 
 ## Typography
 
-
 A good rule of thumb is to choose one font style for the text and another one for headers, but this is up to you. 
 
 Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
@@ -124,4 +123,39 @@ body {
    font-style: italic;
 }
 ```
+
+For your **headers** I would recommend you use `h1` tag only for your brand, `h2` tag for page header or display and `h3`, `h4` and `h5` elements for other headers in the order of their importance.
+
+This creates a semantic structure for your page, which is important. You can always style the headers as you like for the desired visual effect.
+
+## Buttons
+
+By using different styles for your buttons you can create a hierarchy of importance. 
+
+### Call to Action
+
+Your [call to action buttons](https://medium.com/deliveroo-design/lets-do-this-how-to-write-better-calls-to-action-ea534768b599) should be very clear and visible so the user will choose the desired action. Other buttons may have a more subtle colour scheme, so they do not attract attention unnecessarily. 
+
+### Icons
+
+Icon buttons are very effective in conveying meaning with images and are a very common feature in most websites. You could use [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) as the basis for your icons, but most websites use open source icons like those available at [fontawesome.com](https://fontawesome.com/icons?d=gallery&m=free).
+
+### Button vs. link 
+
+You can make a link element (`a`) look like a button, but in order to do so you need to [change it form an inline element to a block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
+
+Don't do this by adding styles to the link element directly (ie. `a { display: block; }`). Instead, create a class that you use for all your buttons and style all links that have this specific style as block level elements.
+
+```
+a.btn { display: block; }
+
+.btn {
+  padding: 0.5em 0.75em;
+  ponter: cursor;
+}
+```
+
+You can style links as buttons for menus, social icons and anything that needs a `href` attribute. For anything else, use `button` element instead
+
+
 
