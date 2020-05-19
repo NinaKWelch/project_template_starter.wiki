@@ -6,9 +6,9 @@ Style guide will evolve as your website grows, so start with the basic styles an
 
 # Creating a style guide
 
-I have included a basic style guide in each of the project templates. You can modify it based on your own needs.
+I have included a basic style guide in each of the project templates. You can use it as a staring point for your own style guide and modify it based on your own needs.
 
-The basic principle are:
+The basic principles for style guides are:
 
 1. Create a class attribute for an element you want to style
 
@@ -32,14 +32,52 @@ The basic principle are:
 3. Use the class you created on your website
 
 ```
-<p class="text-dark">Aliquam sit amet massa sed nisl cursus cursus. In lobortis magna sit amet nunc aliquet, a porttitor nibh posuere.</p>
+<p class="text-dark">Some text you have on your website.</p>
 ```
-
-
-
-
 
 ## Colors
 
+A good rule of thumb is to choose one primary and one secondary colour for your website. Then find a lighter and darker shade for each that you can use for button hover states or for a different shade of a background or text.
 
-Your style guide will include By having reusable classes for headers, text, links, buttons etc. also speeds up the development process
+You should also use a grayscale to pick neutral background and text colors.
+
+Once you have decided what the colors are you can add classes for them. Here are some examples:
+
+```
+/* Background */
+.bg-primary { background-color: #d81b60; } 
+
+.bg-primary-light { background-color: #ff5c8d; }
+
+.bg-light { background-color: #E8E8E8; }
+
+/* Text */
+.text-primary { color: #d81b60; } 
+
+.text-primary-dark { color: #a00037; }
+
+.text-dark { color: #101010; }
+
+/* Buttons */
+.btn-primary { background-color: #d81b60; } 
+
+.btn-primary:hover,
+.btn-primary:active { background-color: #a00037; }
+
+```
+
+There are few tools you can use to create a colour scheme:
+
+- [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.asp) for light and dark colour shades 
+
+- [HTML Color Shades](https://www.w3schools.com/colors/colors_shades.asp) for gray scale
+
+- [Color Schemes] for different automatic colour scheme generators
+
+Other handy alternatives are:
+
+- [Colormind](http://colormind.io/) for generating colour schemes from images
+
+- [Colorrrs](https://www.webfx.com/web-design/hex-to-rgb/) for converting **hex** to **rgb** and vice versa
+
+
