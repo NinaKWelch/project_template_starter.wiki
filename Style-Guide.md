@@ -1,12 +1,12 @@
-Creating a style guide for you website is a good way to ensure the look and feel fo you site stays consistent. With a style guide you can create predefined styles for each element on your page, which makes the development process much faster. 
+Creating a style guide for you website is a good way to ensure the look and feel of you site stays consistent. With a style guide you can create **predefined styles** for each element on your page, which makes the development process much faster. 
 
 Style guide will evolve as your website grows, so start with the basic styles and add more as and when needed. 
 
-[How to design a style guide for websites](https://uxdesign.cc/all-you-need-to-know-about-style-guide-9513ebf50b46) is a good introduction to creating style guides.
+[How to design a style guide for websites](https://uxdesign.cc/all-you-need-to-know-about-style-guide-9513ebf50b46) is a good introductory read.
 
 # Creating a style guide
 
-I have included a basic style guide in each of the project templates. You can use it as a staring point for your own style guide and modify it based on your own needs.
+I have included a basic style guide in each of the project templates. You can use it as a starting point for your own style guide and modify it based on your own needs.
 
 The basic principles for style guides are:
 
@@ -37,11 +37,26 @@ The basic principles for style guides are:
 
 ## Colors
 
-A good rule of thumb is to choose one primary and one secondary colour for your website. Then find a lighter and darker shade for each that you can use for button hover states or for a different shade of a background or text.
+A good rule of thumb is to choose **one primary** and **one secondary** colour for your website. Then find a lighter and darker shade for each that you can use for button hover states or for a different shade of a background or text.
 
-You should also use a grayscale to pick neutral background and text colors.
+You should also use a **grayscale** to pick neutral background and text colors.
 
-Once you have decided what the colors are you can add classes for them. Here are some examples:
+There are few tools you can use for colour exploration:
+
+- [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.asp) for light and dark colour shades 
+
+- [HTML Color Shades](https://www.w3schools.com/colors/colors_shades.asp) for gray scale
+
+- [Color Schemes](https://www.w3schools.com/colors/colors_schemes.asp) for colour scheme generators
+
+Other handy alternatives are:
+
+- [Colormind](http://colormind.io/) for generating colour schemes from images
+
+- [Colorrrs](https://www.webfx.com/web-design/hex-to-rgb/) for converting **hex** to **rgb** and vice versa
+
+
+Once you have decided what your chosen colors are, you can add classes for them. Here are some examples:
 
 ```
 /* Background */
@@ -63,21 +78,8 @@ Once you have decided what the colors are you can add classes for them. Here are
 
 .btn-primary:hover,
 .btn-primary:active { background-color: #a00037; }
-
 ```
 
-There are few tools you can use to create a colour scheme:
 
-- [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.asp) for light and dark colour shades 
-
-- [HTML Color Shades](https://www.w3schools.com/colors/colors_shades.asp) for gray scale
-
-- [Color Schemes] for different automatic colour scheme generators
-
-Other handy alternatives are:
-
-- [Colormind](http://colormind.io/) for generating colour schemes from images
-
-- [Colorrrs](https://www.webfx.com/web-design/hex-to-rgb/) for converting **hex** to **rgb** and vice versa
 
 
