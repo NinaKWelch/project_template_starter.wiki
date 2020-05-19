@@ -83,18 +83,17 @@ Once you have decided what your chosen colors are, you can add classes for them.
 ## Typography
 
 
-A good rule of thumb is to choose one font style for the text and another one for headers, but this is up to you. However, you should select a distinct font for your brand.
+A good rule of thumb is to choose one font style for the text and another one for headers, but this is up to you. 
 
-Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point and then add imported fonts to them, if you so choose. [Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online.
+Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
 
-[Google fonts](https://fonts.google.com/) is a good place to start looking for a suitable font for your brand.
+Even if you use just one font for all your text, you should select a **distinct font** for your brand. [Google fonts](https://fonts.google.com/) is a good place to start looking for something more fancy.
 
-You will have to **import** Google fonts to your project in order to use them. When importing Google fonts, you can choose to import all styles for the specific font or only the ones you need. The less you import, the faster your page will load.
+You will have to **import** Google fonts to your project in order to use them. When importing Google fonts, you can choose to import all styles for the specific font (bold, italic, light, etc.) or only the ones you need. The less you import, the faster your page will load.
 
+Once you have decided what fonts to use, add them to your stylesheet. 
 
-Once you have decided what fonts to use, add them to your style guide. 
-
-1. Link the imported styles to the head element
+1. Link the imported styles to the head element. Here is an example for importing [Lobster](https://fonts.google.com/specimen/Lobster?sidebar.open&selection.family=Lobster|Open+Sans) font and [Open Sans](https://fonts.google.com/specimen/Open+Sans?sidebar.open&selection.family=Lobster|Open+Sans:ital,wght@0,400;0,700;1,400) font with some styles (normal, bold, italic):
 
 ```
 <head>
@@ -104,7 +103,7 @@ Once you have decided what fonts to use, add them to your style guide.
 
 ```
 
-2. Create the styles: 
+2. Add the styles to your CSS. Here are some examples:
 
 ```
 body {
