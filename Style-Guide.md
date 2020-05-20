@@ -144,7 +144,7 @@ Icon buttons are very effective in conveying meaning with images and are a very 
 
 You can make a link element (`a`) look like a button, but in order to do so you need to [change it form an inline element to a block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
 
-Don't do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class  selector that you use for all of your buttons (ie. `btn`) and give it the display property. 
+Do not do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class  selector that you use for all of your buttons (ie. `btn`) and give it the display property. 
 
 ```
 .btn {
