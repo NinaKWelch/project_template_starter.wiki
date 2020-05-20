@@ -64,7 +64,7 @@ Once you have decided what your chosen colors are, you can add classes for them.
 
 .bg-primary-light { background-color: #ff5c8d; }
 
-.bg-light { background-color: #E8E8E8; }
+.bg-light { background-color: #e8e8e8; }
 
 /* Text */
 .text-primary { color: #d81b60; } 
