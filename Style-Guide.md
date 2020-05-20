@@ -1,4 +1,4 @@
-Creating a style guide for you website is a good way to ensure the look and feel of you site stays consistent. With a style guide you can create **predefined styles** for each element on your page, which makes the development process much faster. 
+Creating a style guide for you website is a good way to ensure the look and feel of you site stays consistent. With a style guide you can create **predefined styles** for repeated element on your page, which makes the development process much faster. 
 
 Style guide will evolve as your website grows, so start with the basic styles and add more as and when needed. 
 
