@@ -140,22 +140,39 @@ Your [call to action buttons](https://medium.com/deliveroo-design/lets-do-this-h
 
 Icon buttons are very effective in conveying meaning with images and are a very common feature in most websites. You could use [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) as the basis for your icons, but most websites use open source icons like those available at [fontawesome.com](https://fontawesome.com/icons?d=gallery&m=free).
 
-### Button vs. link 
+### Button element vs. link element
 
 You can make a link element (`a`) look like a button, but in order to do so you need to [change it form an inline element to a block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
 
-Don't do this by adding styles to the link element directly (ie. `a { display: block; }`). Instead, create a class that you use for all your buttons and style all links that have this specific style as block level elements.
+Don't do this by adding styles to the link element directly (ie. `a { display: block; }`). Instead, create a class  selector that you use for all of your buttons (ie. `btn`) and give it the display property. 
 
 ```
-a.btn { display: block; }
-
 .btn {
   padding: 0.5em 0.75em;
   ponter: cursor;
 }
+
+/* all a elements with a class of btn will be displayed as block level elements */
+a.btn { display: block; } 
 ```
 
-You can style links as buttons for menus, social icons and anything that needs a `href` attribute. For anything else, use `button` element instead
+As a rule of thumb for buttons, use the `a` element, if you need a `href` attribute and the `button` element, if you are using javaScript events.
 
+Event tough your HTML will be different, the button may still look the same for the user:
 
+```
+<a href="#" class="btn btn-primary">Subscribe!</a>
 
+<button onclick="doSomething()" class="btn btn-primary">Subscribe!</button>
+```
+
+### Buttons in forms
+
+Buttons inside a `form` element have a different syntax. For them, use `input` element with a `type` attribute of `submit`.
+
+```
+<form>
+  //..
+  <input type="submit" value="Subscribe!" class="btn btn-primary">
+</form>
+```
