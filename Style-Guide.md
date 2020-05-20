@@ -124,7 +124,7 @@ body {
 }
 ```
 
-For your **headers** I would recommend you use `h1` tag only for your brand, `h2` tag for page header or display and `h3`, `h4` and `h5` elements for other headers in the order of their importance.
+For your **headers** I would recommend you use `h1` tag **only** for your brand, `h2` tag for page header or display and `h3`, `h4` and `h5` elements for other headers in the order of their importance.
 
 This creates a semantic structure for your page, which is important. You can always style the headers as you like for the desired visual effect.
 
