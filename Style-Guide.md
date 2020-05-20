@@ -92,7 +92,7 @@ You will have to **import** Google fonts to your project in order to use them. W
 
 Once you have decided what fonts to use, add them to your stylesheet. 
 
-1. Link the imported styles to the head element. Here is an example for importing [Lobster](https://fonts.google.com/specimen/Lobster?sidebar.open&selection.family=Lobster|Open+Sans) font and [Open Sans](https://fonts.google.com/specimen/Open+Sans?sidebar.open&selection.family=Lobster|Open+Sans:ital,wght@0,400;0,700;1,400) font with some styles (normal, bold, italic):
+1. Link the imported styles to the `head` element. Here is an example for importing [Lobster](https://fonts.google.com/specimen/Lobster?sidebar.open&selection.family=Lobster|Open+Sans) font and [Open Sans](https://fonts.google.com/specimen/Open+Sans?sidebar.open&selection.family=Lobster|Open+Sans:ital,wght@0,400;0,700;1,400) font with some styles (normal, bold, italic):
 
 ```
 <head>
