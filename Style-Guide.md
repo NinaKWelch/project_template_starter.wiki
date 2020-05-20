@@ -82,9 +82,9 @@ Once you have decided what your chosen colors are, you can add classes for them.
 
 ## Typography
 
-A good rule of thumb is to choose one font style for the text and another one for headers, but this is up to you. 
+A good rule of thumb is to choose one font style for the **text** and another one for **headers**, but this is up to you. 
 
-Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
+Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, [Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
 
 Even if you use just one font for all your text, you should select a **distinct font** for your brand. [Google fonts](https://fonts.google.com/) is a good place to start looking for something more fancy.
 
