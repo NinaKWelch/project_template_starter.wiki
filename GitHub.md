@@ -76,8 +76,8 @@ For Windows:
 
 ![](https://help.github.com/assets/images/help/desktop/windows-choose-options.png)
 
-This will open a pop-up window.
+For both:
 
-4. Select **Integrations**
+4. Select **Integrations** from the a pop-up window
 
 5. Make sure VS Code is selected as your **external editor** 
