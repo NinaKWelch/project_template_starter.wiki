@@ -89,7 +89,7 @@ A good rule of thumb is to choose one font style for the **text** and another on
 
 Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, [Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
 
-Even if you use a  ingle font for both the text and headers, you should select a **distinct font** for your brand. [Google fonts](https://fonts.google.com/) is a good place to start looking for something more fancy.
+Even if you use a single font for both the text and headers, you should select a **distinct font** for your brand. [Google fonts](https://fonts.google.com/) is a good place to start looking for something more fancy.
 
 You will have to **import** Google fonts to your project in order to use them. When importing Google fonts, you can choose to import all styles for the specific font (bold, italic, light, etc.) or only the ones you need. The less you import, the faster your page will load.
 
