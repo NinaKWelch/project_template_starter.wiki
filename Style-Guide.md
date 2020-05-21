@@ -133,7 +133,7 @@ This creates a semantic structure for your page, which is important. You can alw
 
 ## Buttons
 
-By using different styles for your buttons you can create a hierarchy of importance. 
+By using different styles for your buttons you can create a [hierarchy of importance](https://www.invisionapp.com/inside-design/comprehensive-guide-designing-ux-buttons/). 
 
 ### Call to Action
 
