@@ -78,6 +78,6 @@ For Windows:
 
 For both:
 
-4. Select **Integrations** from the a pop-up window
+4. Select **Integrations** from the pop-up menu
 
 5. Make sure VS Code is selected as your **external editor** 
