@@ -6,7 +6,14 @@ Style guide will evolve as your website grows, so start with the basic styles an
 
 # Creating a style guide
 
-I have included a basic style guide in each of the project templates. You can use it as a starting point for your own style guide and modify it based on your own needs.
+I have included a basic style guide in the project templates. You can use it as a starting point for your own style guide and modify it based on your own needs.
+
+***
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590027402/_styleguide_1_flbqqf.png)
+
+### Styleguide example 
+***
+
 
 The basic principles for style guides are:
 
