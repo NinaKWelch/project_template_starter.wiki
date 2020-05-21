@@ -143,9 +143,18 @@ Your [call to action buttons](https://medium.com/deliveroo-design/lets-do-this-h
 
 Icon buttons are very effective in conveying meaning with images and are a very common feature in most websites. You could use [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) as the basis for your icons, but most websites use open source icons like those available at [fontawesome.com](https://fontawesome.com/icons?d=gallery&m=free).
 
+You can use the Font Awesome icons in two ways:
+
+```
+<button type="button" class="btn fas fa-search" aria-label="Search"></button>
+<button type="button" class="btn" aria-label="Search"><i class="fas fa-search"></i></button>
+```
+
+Because these icon buttons have no visible text, you should add an [aria-label](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html) describing what the button does for accessibility purposes.
+
 ### Button element vs. link element
 
-You can make a link element (`a`) look like a button, but in order to do so, you need to [change it form an inline element to a block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
+You can make a link element (`a`) look like a button, but in order to do so, you need to [change it form an inline to a block or inline-block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
 
 Do not do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class selector that you use for all of your buttons (ie. `btn`) and give any `a` element with that class the display property. 
 
@@ -159,19 +168,19 @@ Do not do this by adding css properties to the link element directly (ie. `a { d
 a.btn { display: block; } 
 ```
 
-As a rule of thumb for buttons, use the `a` element, if you need a `href` attribute and the `button` element, if you are using javaScript events.
+As a rule of thumb for buttons, use the [a](https://www.w3schools.com/css/css_link.asp) element, if you need a `href` attribute and the [button](https://www.w3schools.com/css/css3_buttons.asp) element, if you are using javaScript events.
 
-Event though your HTML will be different, the button may still look the same for the user:
+Event though your HTML will be different, the button can still look the same for the user:
 
 ```
 <a href="#" class="btn btn-primary">Subscribe!</a>
 
-<button onclick="doSomething()" class="btn btn-primary">Subscribe!</button>
+<button type="button" onclick="doSomething()" class="btn btn-primary">Subscribe!</button>
 ```
 
 ### Buttons in forms
 
-Buttons inside a `form` element have a different syntax. For them, use `input` element with a `type` attribute of `submit`.
+Buttons inside a [form](https://www.w3schools.com/css/css_form.asp) element have a different syntax. For them, use `input` element and then, depending on the usage, add a `type` attribute of `button`, `reset` or `submit`.
 
 ```
 <form>
@@ -179,3 +188,10 @@ Buttons inside a `form` element have a different syntax. For them, use `input` e
   <input type="submit" value="Subscribe!" class="btn btn-primary">
 </form>
 ```
+
+If your project has forms, you could add form styles to your style guide as well.
+
+
+
+
+
