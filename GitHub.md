@@ -10,7 +10,8 @@
 
 5. Sign in
 
-Your landing page should look something like this
+***
+Your landing page should look something like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590086136/github_1_yitxiw.png)
 ***
