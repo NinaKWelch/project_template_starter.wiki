@@ -76,7 +76,7 @@ For Windows:
 
 ![](https://help.github.com/assets/images/help/desktop/windows-choose-options.png)
 
-For both:
+This will open a pop-up window.
 
 4. Select **Integrations**
 
