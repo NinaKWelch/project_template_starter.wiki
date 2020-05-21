@@ -10,8 +10,6 @@ I have included a basic style guide in the project templates. You can use it as 
 
 ***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590027402/_styleguide_1_flbqqf.png)
-
-### Styleguide example 
 ***
 
 
