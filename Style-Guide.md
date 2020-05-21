@@ -59,7 +59,7 @@ There are many online tools you can use for colour exploration. Here are few exa
 - [Colorrrs](https://www.webfx.com/web-design/hex-to-rgb/) for converting **hex** to **rgb** and vice versa
 
 
-Once you have decided what your chosen colors are, you can add classes for them. Here are some examples:
+Once you have decided what your chosen colours are, you can add classes for them. Here are some examples:
 
 ```
 /* Background */
