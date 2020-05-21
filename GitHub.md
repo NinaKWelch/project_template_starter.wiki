@@ -58,7 +58,7 @@ If you have any issues, check the [help](https://help.github.com/en/desktop/gett
 
 Let's make sure that VS Code is selected as our default code editor 
 
-1. Open your GitHub Desktop application
+1. Open your **GitHub Desktop** application
 
 For MacOS:
 
@@ -66,7 +66,7 @@ For MacOS:
 
 3. Click **Preferences**
 
-![](https://help.github.com/assets/images/help/desktop/mac-choose-preferences.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_250/v1590090305/github_2_vpvktf.png)
 
 For Windows:
 
