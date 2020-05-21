@@ -17,7 +17,7 @@ Your landing page should look something like this
 
 # GitHub Desktop
 
- We will use **GitHub Desktop** for uploading our project to GutHub, so that we can publish it with **GitHub Pages**.
+ We will use **GitHub Desktop** for uploading our project to GitHub, so that we can publish it with **GitHub Pages**.
 
 ## Installing
 
