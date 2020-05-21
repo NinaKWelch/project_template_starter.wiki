@@ -46,15 +46,13 @@ A good rule of thumb is to choose **one primary** and **one secondary** colour f
 
 You should also use a **grayscale** to pick neutral background and text colors.
 
-There are few tools you can use for colour exploration:
+There are many online tools you can use for colour exploration. Here are few examples:
 
 - [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.asp) for light and dark colour shades 
 
 - [HTML Color Shades](https://www.w3schools.com/colors/colors_shades.asp) for gray scale
 
 - [Color Schemes](https://www.w3schools.com/colors/colors_schemes.asp) for colour scheme generators
-
-Other handy alternatives are:
 
 - [Colormind](http://colormind.io/) for generating colour schemes from images
 
