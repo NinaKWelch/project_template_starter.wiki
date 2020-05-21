@@ -34,7 +34,7 @@ The basic principles for style guides are:
 
 ```
 
-3. Use the class you created on your website
+3. Use the class selector on your website
 
 ```
 <p class="text-dark">Some text you have on your website.</p>
