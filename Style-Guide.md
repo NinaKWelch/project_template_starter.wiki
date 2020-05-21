@@ -145,9 +145,9 @@ Icon buttons are very effective in conveying meaning with images and are a very 
 
 ### Button element vs. link element
 
-You can make a link element (`a`) look like a button, but in order to do so you need to [change it form an inline element to a block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
+You can make a link element (`a`) look like a button, but in order to do so, you need to [change it form an inline element to a block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
 
-Do not do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class  selector that you use for all of your buttons (ie. `btn`) and give any `a` element with that class the display property. 
+Do not do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class selector that you use for all of your buttons (ie. `btn`) and give any `a` element with that class the display property. 
 
 ```
 .btn {
@@ -161,7 +161,7 @@ a.btn { display: block; }
 
 As a rule of thumb for buttons, use the `a` element, if you need a `href` attribute and the `button` element, if you are using javaScript events.
 
-Event tough your HTML will be different, the button may still look the same for the user:
+Event though your HTML will be different, the button may still look the same for the user:
 
 ```
 <a href="#" class="btn btn-primary">Subscribe!</a>
