@@ -215,6 +215,9 @@ Buttons inside a [form](https://www.w3schools.com/css/css_form.asp) element have
 If your project has forms, you could add form styles to your style guide as well.
 
 
+# Bootstrap
 
+Bootstrap gives you many of the styles out of the box.
 
+You can use [component classes](https://getbootstrap.com/docs/4.5/components/alerts/) for many elements or [utility classes](https://getbootstrap.com/docs/4.5/utilities/borders/) form spacing, colours and text (+ much more).
 
