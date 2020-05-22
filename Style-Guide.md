@@ -12,9 +12,15 @@ I have included a basic style guide in the project templates. You can use it as 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590027402/_styleguide_1_flbqqf.png)
 ***
 
-The basic principles for style guides are:
+## Bootstrap
 
-1. Create a class attribute for an element you want to style
+Bootstrap gives you many of the styles out of the box.
+
+You can use [component classes](https://getbootstrap.com/docs/4.5/components/alerts/) for pre-styled elements or [utility classes](https://getbootstrap.com/docs/4.5/utilities/borders/) for spacing, colours and text (+ much more).
+
+## Flexbox
+
+If you are not using Bootstrap, you have to create a class attribute for an element you want to style:
 
 ```
 .text-dark {
@@ -22,7 +28,9 @@ The basic principles for style guides are:
 }
 ```
 
-2. Display that element in your style guide
+## Adding styles to your style guide
+
+1. Display that element in your style guide
 
 ```
 <h3>Fonts</3>
@@ -33,13 +41,13 @@ The basic principles for style guides are:
 
 ```
 
-3. Use the class selector on your website
+2. Use the class selector on your website
 
 ```
 <p class="text-dark">Some text you have on your website.</p>
 ```
 
-## Colors
+# Colors
 
 A good rule of thumb is to choose **one primary** and **one secondary** colour for your website. Then find a lighter and darker shade for each that you can use for button hover states or for a different shade of a background or text.
 
@@ -98,7 +106,7 @@ Once you have decided what your chosen colours are, you can add classes for them
 }
 ```
 
-## Typography
+# Typography
 
 A good rule of thumb is to choose one font style for the **text** and another one for **headers**, but this is up to you. 
 
@@ -150,15 +158,15 @@ For your **headers** I would recommend you use `h1` tag **only** for your brand,
 
 This creates a semantic structure for your page, which is important. You can always style the headers as you like for the desired visual effect.
 
-## Buttons
+# Buttons
 
 By using different styles for your buttons you can create a [hierarchy of importance](https://www.invisionapp.com/inside-design/comprehensive-guide-designing-ux-buttons/). 
 
-### Call to Action
+## Call to Action
 
 Your [call to action buttons](https://medium.com/deliveroo-design/lets-do-this-how-to-write-better-calls-to-action-ea534768b599) should be very clear and visible so the user will choose the desired action. Other buttons may have a more subtle colour scheme, so they do not attract attention unnecessarily. 
 
-### Icons
+## Icons
 
 Icon buttons are very effective in conveying meaning with images and are a very common feature in most websites. You could use [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) as the basis for your icons, but most websites use open source icons like those available at [fontawesome.com](https://fontawesome.com/icons?d=gallery&m=free).
 
@@ -171,7 +179,7 @@ You can use the Font Awesome icons in two ways:
 
 Because these icon buttons have **no visible text**, you should add an [aria-label](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html) describing what the button does for accessibility purposes.
 
-### Button element vs. link element
+## Button element vs. link element
 
 You can make a link element (`a`) look like a button, but in order to do so, you need to [change it form an inline to a `block` or `inline-block` level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
 
@@ -201,7 +209,7 @@ Event though your HTML will be different, the button can still look the same for
 </button>
 ```
 
-### Buttons in forms
+## Buttons in forms
 
 Buttons inside a [form](https://www.w3schools.com/css/css_form.asp) element have a different syntax. For them, use `input` element and then, depending on the usage, add a `type` attribute of `button`, `reset` or `submit`.
 
@@ -215,9 +223,4 @@ Buttons inside a [form](https://www.w3schools.com/css/css_form.asp) element have
 If your project has forms, you could add form styles to your style guide as well.
 
 
-# Bootstrap
-
-Bootstrap gives you many of the styles out of the box.
-
-You can use [component classes](https://getbootstrap.com/docs/4.5/components/alerts/) for pre-styled elements or [utility classes](https://getbootstrap.com/docs/4.5/utilities/borders/) for spacing, colours and text (+ much more).
 
