@@ -28,7 +28,7 @@ If you are not using Bootstrap, you have to create a class attribute for an elem
 }
 ```
 
-## Adding styles to your style guide
+# Adding styles to your style guide
 
 1. Display that element in your style guide
 
