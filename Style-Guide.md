@@ -12,7 +12,6 @@ I have included a basic style guide in the project templates. You can use it as 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590027402/_styleguide_1_flbqqf.png)
 ***
 
-
 The basic principles for style guides are:
 
 1. Create a class attribute for an element you want to style
@@ -63,31 +62,47 @@ Once you have decided what your chosen colours are, you can add classes for them
 
 ```
 /* Background */
-.bg-primary { background-color: #d81b60; } 
+.bg-primary {
+  background-color: #d81b60; 
+} 
 
-.bg-primary-light { background-color: #ff5c8d; }
+.bg-primary-light {
+  background-color: #ff5c8d;
+}
 
-.bg-light { background-color: #e8e8e8; }
+.bg-light {
+  background-color: #e8e8e8;
+}
 
 /* Text */
-.text-primary { color: #d81b60; } 
+.text-primary { 
+  color: #d81b60; 
+} 
 
-.text-primary-dark { color: #a00037; }
+.text-primary-dark { 
+  color: #a00037; 
+}
 
-.text-dark { color: #101010; }
+.text-dark { 
+  color: #101010; 
+}
 
 /* Buttons */
-.btn-primary { background-color: #d81b60; } 
+.btn-primary { 
+  background-color: #d81b60; 
+} 
 
 .btn-primary:hover,
-.btn-primary:active { background-color: #a00037; }
+.btn-primary:active { 
+  background-color: #a00037; 
+}
 ```
 
 ## Typography
 
 A good rule of thumb is to choose one font style for the **text** and another one for **headers**, but this is up to you. 
 
-Use the [Web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, [Sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
+Use the [web safe font combinations](https://www.w3schools.com/cssref/css_websafe_fonts.asp) as a starting point. Generally, [sans-serif](https://www.w3.org/Style/Examples/007/fonts.en.html) fonts work better online. 
 
 Even if you use a single font for both the text and headers, you should select a **distinct font** for your brand. [Google fonts](https://fonts.google.com/) is a good place to start looking for something more fancy.
 
@@ -100,7 +115,11 @@ Once you have decided what fonts to use, add them to your stylesheet.
 ```
 <head>
   //...
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap"
+    crossorigin="anonymous"
+  >
 </head>
 
 ```
@@ -150,13 +169,13 @@ You can use the Font Awesome icons in two ways:
 <button type="button" class="btn" aria-label="Search"><i class="fas fa-search"></i></button>
 ```
 
-Because these icon buttons have no visible text, you should add an [aria-label](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html) describing what the button does for accessibility purposes.
+Because these icon buttons have **no visible text**, you should add an [aria-label](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html) describing what the button does for accessibility purposes.
 
 ### Button element vs. link element
 
-You can make a link element (`a`) look like a button, but in order to do so, you need to [change it form an inline to a block or inline-block level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
+You can make a link element (`a`) look like a button, but in order to do so, you need to [change it form an inline to a `block` or `inline-block` level element](https://www.w3schools.com/html/html_blocks.asp) for the top and bottom padding to be applied. The padding is important as it increases the clickable area. 
 
-Do not do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class selector that you use for all of your buttons (ie. `btn`) and give any `a` element with that class the display property. 
+Do not do this by adding css properties to the link element directly (ie. `a { display: block; }`). Instead, create a class selector that you use for all of your buttons (ie. `btn`) and give any `a` element with that class the `display` property. 
 
 ```
 .btn {
@@ -165,7 +184,9 @@ Do not do this by adding css properties to the link element directly (ie. `a { d
 }
 
 /* all a elements with a class of btn will be displayed as block level elements */
-a.btn { display: block; } 
+a.btn {
+  display: inline-block;
+} 
 ```
 
 As a rule of thumb for buttons, use the [a](https://www.w3schools.com/css/css_link.asp) element, if you need a `href` attribute and the [button](https://www.w3schools.com/css/css3_buttons.asp) element, if you are using javaScript events.
