@@ -196,7 +196,9 @@ Event though your HTML will be different, the button can still look the same for
 ```
 <a href="#" class="btn btn-primary">Subscribe!</a>
 
-<button type="button" onclick="doSomething()" class="btn btn-primary">Subscribe!</button>
+<button type="button" onclick="doSomething()" class="btn btn-primary">
+  Subscribe!
+</button>
 ```
 
 ### Buttons in forms
