@@ -34,8 +34,7 @@ Your project should look something like this:
 
 Check [Project Editor](https://blog.codepen.io/documentation/project-editor/) and [Directories and Files](https://blog.codepen.io/documentation/directories-and-files/) for more information.
 
-The CodePen Projects are different than Pens. For Pens, you only add the HTML inside the `body` tag. For Projects you have to addd all the HTML as you would in your VS Code. So you need to add a `doctype` declaration as well as `head`, `html` and `body` tags.
-
+The CodePen Projects are different than Pens. For Pens, you only add the HTML inside the `body` tag. For Projects you have to add all the HTML as you would in your VS Code. So you need to add a `doctype` declaration as well as `head`, `html` and `body` tags.
 
 ## Sharing a project
 
