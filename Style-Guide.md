@@ -16,7 +16,9 @@ I have included a basic style guide in the project templates. You can use it as 
 
 Bootstrap gives you many of the styles out of the box.
 
-You can use [component classes](https://getbootstrap.com/docs/4.5/components/alerts/) for pre-styled elements or [utility classes](https://getbootstrap.com/docs/4.5/utilities/borders/) for spacing, colours and text (+ much more).
+You can use [component classes](https://getbootstrap.com/docs/4.5/components/alerts/) for pre-styled elements or [utility classes](https://getbootstrap.com/docs/4.5/utilities/borders/) for spacing, colours and text (+ much more). 
+
+For typography and responsive images, check the [content](https://getbootstrap.com/docs/4.5/content/) section.
 
 ## Flexbox
 
