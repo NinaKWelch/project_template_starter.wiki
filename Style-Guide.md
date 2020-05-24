@@ -20,7 +20,7 @@ You can use [component classes](https://getbootstrap.com/docs/4.5/components/ale
 
 ## Flexbox
 
-If you are not using Bootstrap, you have to create a class attribute for an element you want to style:
+If you are not using Bootstrap, you have to create a css class selector for an element you want to style:
 
 ```
 .text-dark {
