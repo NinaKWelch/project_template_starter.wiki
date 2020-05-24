@@ -193,7 +193,7 @@ You can make a link element (`a`) look like a button, but in order to do so, you
   ponter: cursor;
 }
 
-/* all a elements with a class of btn will be displayed as block level elements */
+/* all a elements with a class of btn will be displayed as inline-block level elements */
 a.btn {
   display: inline-block;
 } 
