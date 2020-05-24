@@ -30,7 +30,7 @@ If you are not using Bootstrap, you have to create a css class selectors with th
 
 # Adding styles to your style guide
 
-1. Display that element in your style guide
+1. Display the style in your style guide
 
 ```
 <h3>Fonts</3>
@@ -41,7 +41,7 @@ If you are not using Bootstrap, you have to create a css class selectors with th
 
 ```
 
-2. Use the class selector on your website
+2. Use the style on your website
 
 ```
 <p class="text-dark">Some text you have on your website.</p>
