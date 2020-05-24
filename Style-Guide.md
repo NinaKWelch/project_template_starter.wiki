@@ -179,7 +179,7 @@ You can use the Font Awesome icons in two ways:
 <button type="button" class="btn" aria-label="Search"><i class="fas fa-search"></i></button>
 ```
 
-Because these icon buttons have **no visible text**, you should add an [aria-label](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html) describing what the button does for accessibility purposes.
+Because these icon buttons have **no visible text**, you should add an [aria-label](https://www.w3.org/TR/WCAG20-TECHS/ARIA14.html) describing what the button does for [accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/) purposes.
 
 ## Button element vs. link element
 
