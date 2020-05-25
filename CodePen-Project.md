@@ -70,7 +70,7 @@ This copies all the project files to your own account as if it was your own proj
 
 ## Accessing the project 
 
-To access the project you copied (or created if you are the project manager), click on your profile pic at the top right corner, select **Dashboard** and then **Projects**.
+To access the project you copied (or created if you are the project manager), click on the avatar at the top right corner, select **Dashboard** and then **Projects**.
 
 ## Linking the project
 
