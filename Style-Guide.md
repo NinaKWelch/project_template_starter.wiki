@@ -131,7 +131,6 @@ Once you have decided what fonts to use, add them to your stylesheet.
     crossorigin="anonymous"
   >
 </head>
-
 ```
 
 2. Add the styles to your CSS. Here are some examples:
@@ -171,6 +170,19 @@ Your [call to action buttons](https://medium.com/deliveroo-design/lets-do-this-h
 ## Icons
 
 Icon buttons are very effective in conveying meaning with images and are a very common feature in most websites. You could use [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) as the basis for your icons, but most websites use open source icons like those available at [fontawesome.com](https://fontawesome.com/icons?d=gallery&m=free).
+
+Start by linking FontAwesome styles to the `head` element.
+
+```
+<head>
+  //...
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css"
+    crossorigin="anonymous"
+  >
+</head>
+```
 
 You can use the Font Awesome icons in two ways:
 
